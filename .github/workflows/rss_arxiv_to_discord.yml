@@ -11,14 +11,14 @@ jobs:
 
     steps:
       - name: リポジトリをチェックアウト
-        uses: actions/checkout@v3
+        uses: actions/checkout@v5
         with:
           token: ${{ secrets.GITHUB_TOKEN }}  # GITHUB_TOKEN を明示的に指定
 
       - name: Python環境のセットアップ
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v6
         with:
-          python-version: "3.9"
+          python-version: "3.12"
 
       - name: 依存関係のインストール
         run: pip install requests feedparser
